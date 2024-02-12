@@ -54,8 +54,8 @@ Go to secrets actions [link](https://github.com/Arquisoft/wiq_es1c/settings/secr
 
 And now we have to set the correct tokens for the deployment to work
 
-DEPLOY_HOST -> The IP of your machine
-DEPLOY_KEY -> The key you used to connect over SSH
-DEPLOY_USER -> Your machine user (If you didnt change anything it should be azureuser)
+- DEPLOY_HOST -> The IP of your machine
+- DEPLOY_KEY -> The key you used to connect over SSH
+- DEPLOY_USER -> Your machine user (If you didnt change anything it should be azureuser)
 
 
