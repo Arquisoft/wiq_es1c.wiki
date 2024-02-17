@@ -5,7 +5,6 @@
 
 [[13 02 2024]]
 
----
 # Architectural
 [[ADR 01 (JavaScript)]]
 
@@ -23,7 +22,5 @@
 
 [[ADR 08 (Reacr-router-dom)]]
 
-
----
 # Tutorials
 [[Deploy app on azure]]
