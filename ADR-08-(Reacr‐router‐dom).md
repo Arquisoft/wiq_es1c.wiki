@@ -1,4 +1,4 @@
-# ADR 08 (Reacr-router-dom)
+# ADR 08 (React-router-dom)
 
 ## Decision
 
@@ -11,3 +11,7 @@ Accepted.
 ## Consequences
 
 React-router-dom makes the process of building routes much easier. Also, when the user changes route, the virtual dom itself renders the new component.
+
+## Risks
+
+General lack of experience and vendor lock in
