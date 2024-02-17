@@ -20,7 +20,9 @@
 
 [[ADR 07 (Testing react library)]]
 
-[[ADR 08 (Reacr-router-dom)]]
+[[ADR 08 (React-router-dom)]]
+
+[[ADR 09 (Sequelize ORM)]]
 
 # Tutorials
 [[Deploy app on azure]]
