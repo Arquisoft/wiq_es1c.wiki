@@ -11,3 +11,7 @@ Accepted.
 ## Consequences
 
 Material UI allows us to save time when designing the inferfaces that the user will be using.
+
+## Risks
+
+A general lack of knowelge of how the material UI works might lead to some development bottlenecks.
