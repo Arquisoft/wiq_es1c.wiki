@@ -1,4 +1,4 @@
-# ADR 08 (React-router-dom)
+# ADR 08 (React router dom)
 
 ## Decision
 
