@@ -32,5 +32,7 @@
 
 [[ADR 09 (Sequelize ORM)]]
 
+[[ADR 10 (MongoDB)]]
+
 # Tutorials
 [[Deploy app on azure]]
