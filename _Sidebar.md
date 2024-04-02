@@ -42,5 +42,6 @@
 
 [[ADR 12 (Question Templates)]]
 
+[[ADR 13 (Prometheus Database)]]
 # Tutorials
 [[Deploy app on azure]]
