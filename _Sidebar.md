@@ -40,5 +40,7 @@
 
 [[ADR 11 (Question Cache)]]
 
+[[ADR 12 (Question Templates)]]
+
 # Tutorials
 [[Deploy app on azure]]
