@@ -43,5 +43,7 @@
 [[ADR 12 (Question Templates)]]
 
 [[ADR 13 (Prometheus Database)]]
+
+[[ADR 14 (Grafana Dashboard)]]
 # Tutorials
 [[Deploy app on azure]]
