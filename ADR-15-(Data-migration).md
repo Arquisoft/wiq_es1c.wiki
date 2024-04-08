@@ -1,9 +1,9 @@
 # ADR 15 (Data migration)
 ## Decision
-We have decided to migrate our database information.
+We're incorporating Sequelize's data migration scheme into our database and model design. This allows for automatic data migrations, reducing the risk of data loss during changes.
 ## Status
 Accepted.
 ## Consequences
-As we have decided to apply data migration we will be able to preserve our database information over time.
+With Sequelize, we can modify the database schema without risking data loss or relying on manual migrations (prone to human error), making our system more flexible and robust.
 ## Risks
-The main risk we have encoutered is the difficulty of learning how to use this technique in itself which took a long time.
+Learning to use auto data migration may be challenging initially, but it's worth it for the long-term benefits.
