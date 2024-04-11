@@ -49,5 +49,7 @@
 [[ADR 14 (Grafana Dashboard)]]
 
 [[ADR 15 (Data Migration)]]
+
+[[ADR 16 (i18next)]]
 # Tutorials
 [[Deploy app on azure]]
