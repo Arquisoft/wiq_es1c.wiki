@@ -21,6 +21,8 @@
 
 [[16 04 2024]]
 
+[[23 04 2024]]
+
 # Architectural
 [[ADR 01 (JavaScript)]]
 
